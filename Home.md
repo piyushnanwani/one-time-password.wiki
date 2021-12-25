@@ -11,3 +11,9 @@ Your Own Server ( Using REST Framework )
 ![](https://user-images.githubusercontent.com/35925360/147319256-ac9b54ae-916c-4009-8be8-b6c924f70151.png)
 - To have access to the database we need the service account credentials (.json) which will get from Project settings.(service a/c -> admin sdk)
 3. Now we will setup the authentication ( Authentication Tab in Firebase console -> `Setup Sign In Method` -> Enable Anonymous ( means we will manage ourselves )
+
+Quick Note:
+
+Google Cloud Functions only allow you to access outside API's (like Twilio) if you have a paid Firebase account.  You can upgrade your account to a paid 'Blaze' plan to get the Twilio integration working.  The 'Blaze' plan is a 'pay as you go' plan, see here: https://firebase.google.com/pricing/.  In practice, we'll run our google cloud functions only a handful of times, so I fully expect you to be charged $0 for the code we run in this course.
+
+In short, you can add on the Blaze plan with a credit card, then immediately cancel it after we finish testing, and you should not get billed for any significant amount.
